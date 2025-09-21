@@ -1,0 +1,159 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #0692e3;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+}
+header nav ul {
+    list-style: none;
+    padding: 0;
+}
+header nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero Section */
+#hero {
+    background-color: #2a8dae;
+    color: #fff;
+    padding: 50px 0;
+    text-align: center;
+}
+#hero h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+#hero p {
+    font-size: 1.5em;
+}
+
+/* About Section */
+#about {
+    padding: 20px;
+    background-color: #2a8dae;
+    text-align: center;
+}
+#about h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+#about p {
+    font-size: 1.2em;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Players Section */
+#players {
+    padding: 20px;
+    background-color: #2a8dae;
+    text-align: center;
+}
+#players h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+.player-card {
+    display: inline-block;
+    width: 200px;
+    margin: 10px;
+    background-color: #257c9c;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.player-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+.player-card h3 {
+    margin-top: 10px;
+    font-size: 1.5em;
+}
+.player-card p {
+    font-size: 1.2em;
+}
+
+/* Schedule Section */
+#schedule {
+    padding: 20px;
+    background-color: #2a8dae;
+    text-align: center;
+}
+#schedule h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+#schedule ul {
+    list-style: none;
+    padding: 0;
+}
+#schedule ul li {
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+/* Contact Section */
+#contact {
+    padding: 20px;
+    background-color: #2a8dae;
+    text-align: center;
+}
+#contact h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+#contact form {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+#contact form input,
+#contact form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #2b821a;
+    border-radius: 5px;
+}
+#contact form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #babe3c;
+    color: #2ca064;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    cursor: pointer;
+}
+#contact form button:hover {
+    background-color: #00bac0;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: #411274;
+    text-align: center;
+    padding: 10px 0;
+}
